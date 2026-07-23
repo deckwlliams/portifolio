@@ -10,10 +10,10 @@ import { FormEvent, useEffect, useRef, useState } from "react";
 
 const LINKS = {
   github: "https://github.com/deckwlliams",
-  linkedin: "https://www.linkedin.com/in/placeholder-derick",
+  linkedin: "https://www.linkedin.com/in/derickwilliams06/",
   instagram: "https://www.instagram.com/placeholder-derick",
-  email: "mailto:derick.placeholder@email.com",
-  whatsapp: "https://wa.me/5500000000000?text=Ol%C3%A1%2C%20Derick!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+  email: "mailto:derickprogramador@gmail.com",
+  whatsapp: "https://wa.me/5511919131511?text=Ol%C3%A1%2C%20Derick!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
   resume: "#curriculo-placeholder",
 };
 
@@ -264,7 +264,7 @@ export default function Home() {
               <p>Estou disponível para oportunidades, projetos, parcerias e novos desafios. Entre em contato para conversarmos.</p>
               <div className="contact-links">
                 <a href={LINKS.whatsapp}><MessageCircle /><span><small>WhatsApp</small>Iniciar conversa</span><ArrowRight /></a>
-                <a href={LINKS.email}><Mail /><span><small>E-mail</small>derick.placeholder@email.com</span><ArrowRight /></a>
+                <a href={LINKS.email}><Mail /><span><small>E-mail</small>derickprogramador@gmail.com</span><ArrowRight /></a>
               </div>
               <div className="social-row">
                 <IconLink href={LINKS.linkedin} label="LinkedIn"><Linkedin /></IconLink><IconLink href={LINKS.github} label="GitHub"><Github /></IconLink><IconLink href={LINKS.instagram} label="Instagram"><Instagram /></IconLink>

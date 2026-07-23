@@ -19,6 +19,6 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  const schema = { "@context": "https://schema.org", "@type": "Person", name: "Derick Williams", jobTitle: "Desenvolvedor Full Stack", url: "https://derick-williams-portfolio.example.com", sameAs: ["https://github.com/deckwlliams"] };
+  const schema = { "@context": "https://schema.org", "@type": "Person", name: "Derick Williams", jobTitle: "Desenvolvedor Full Stack", email: "mailto:derickprogramador@gmail.com", url: "https://derick-williams-portfolio.example.com", sameAs: ["https://github.com/deckwlliams", "https://www.linkedin.com/in/derickwilliams06/"] };
   return <html lang="pt-BR"><body className={`${geist.variable} ${mono.variable}`}><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />{children}</body></html>;
 }
