@@ -1,0 +1,157 @@
+[2mDefault inspector port 9229 not available, using 9230 instead
+[22m
+[2m14:39:55[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vinext] RSC HMR error: Error: Connection closed.
+    at close (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=1092d971:2364:36)
+    at progress (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=1092d971:2437:28)
+[2m14:40:04[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mSyntaxError: The requested module '/node_modules/.vite/deps/lucide-react.js?v=6f7ca008' does not provide an export named 'Github'
+[2m14:40:04[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mThe above error occurred in a React component:
+
+    at AwaitAppRenderDependencies [Server] (<anonymous>)
+    at Slot (http://localhost:3001/node_modules/vinext/dist/shims/slot.js?v=1092d971:42:17)
+    at LayoutSegmentProvider (http://localhost:3001/node_modules/vinext/dist/shims/layout-segment-context.js?v=1092d971:32:34)
+    at RedirectErrorBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:56:3)
+    at RedirectBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:86:29)
+    at Children (http://localhost:3001/node_modules/vinext/dist/shims/slot.js?v=1092d971:64:17)
+    at body (<anonymous>)
+    at html (<anonymous>)
+    at RootLayout [Server] (<anonymous>)
+    at default (about://React/Server/C:/Users/user/Documents/portifolio/app/layout.tsx?1:58:26)
+    at default (about://React/Server/C:/Users/user/Documents/portifolio/app/layout.tsx?1:58:26)
+    at Slot (http://localhost:3001/node_modules/vinext/dist/shims/slot.js?v=1092d971:42:17)
+    at LayoutSegmentProvider (http://localhost:3001/node_modules/vinext/dist/shims/layout-segment-context.js?v=1092d971:32:34)
+    at Slot (http://localhost:3001/node_modules/vinext/dist/shims/slot.js?v=1092d971:42:17)
+    at NavigationCommitSignal (http://localhost:3001/node_modules/vinext/dist/server/app-browser-navigation-controller.js?v=1092d971:184:36)
+    at RedirectErrorBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:56:3)
+    at RedirectBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:86:29)
+    at DevRecoveryBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:268:3)
+    at BrowserRoot (http://localhost:3001/node_modules/vinext/dist/server/app-browser-entry.js?v=1092d971:209:24)
+[2m14:40:05[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mSyntaxError: The requested module '/node_modules/.vite/deps/lucide-react.js?v=6f7ca008' does not provide an export named 'Github'
+[2m14:40:05[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mThe above error occurred in a React component:
+
+    at Lazy (<anonymous>)
+    at Slot (http://localhost:3001/node_modules/vinext/dist/shims/slot.js?v=1092d971:42:17)
+    at LayoutSegmentProvider (http://localhost:3001/node_modules/vinext/dist/shims/layout-segment-context.js?v=1092d971:32:34)
+    at RedirectErrorBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:56:3)
+    at RedirectBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:86:29)
+    at Slot (http://localhost:3001/node_modules/vinext/dist/shims/slot.js?v=1092d971:42:17)
+    at NavigationCommitSignal (http://localhost:3001/node_modules/vinext/dist/server/app-browser-navigation-controller.js?v=1092d971:184:36)
+    at RedirectErrorBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:56:3)
+    at RedirectBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:86:29)
+    at DevRecoveryBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:268:3)
+    at BrowserRoot (http://localhost:3001/node_modules/vinext/dist/server/app-browser-entry.js?v=1092d971:209:24)
+[2m14:40:10[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mSyntaxError: The requested module '/node_modules/.vite/deps/lucide-react.js?v=6f7ca008' does not provide an export named 'Github'
+[2m14:40:10[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mThe above error occurred in a React component:
+
+    at Lazy (<anonymous>)
+    at AwaitAppRenderDependencies [Server] (<anonymous>)
+    at Slot (http://localhost:3001/node_modules/vinext/dist/shims/slot.js?v=1092d971:42:17)
+    at LayoutSegmentProvider (http://localhost:3001/node_modules/vinext/dist/shims/layout-segment-context.js?v=1092d971:32:34)
+    at RedirectErrorBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:56:3)
+    at RedirectBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:86:29)
+    at Children (http://localhost:3001/node_modules/vinext/dist/shims/slot.js?v=1092d971:64:17)
+    at body (<anonymous>)
+    at html (<anonymous>)
+    at RootLayout [Server] (<anonymous>)
+    at default (about://React/Server/C:/Users/user/Documents/portifolio/app/layout.tsx?10:104:26)
+    at default (about://React/Server/C:/Users/user/Documents/portifolio/app/layout.tsx?10:104:26)
+    at Slot (http://localhost:3001/node_modules/vinext/dist/shims/slot.js?v=1092d971:42:17)
+    at LayoutSegmentProvider (http://localhost:3001/node_modules/vinext/dist/shims/layout-segment-context.js?v=1092d971:32:34)
+    at Slot (http://localhost:3001/node_modules/vinext/dist/shims/slot.js?v=1092d971:42:17)
+    at NavigationCommitSignal (http://localhost:3001/node_modules/vinext/dist/server/app-browser-navigation-controller.js?v=1092d971:184:36)
+    at RedirectErrorBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:56:3)
+    at RedirectBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:86:29)
+    at DevRecoveryBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:268:3)
+    at BrowserRoot (http://localhost:3001/node_modules/vinext/dist/server/app-browser-entry.js?v=1092d971:209:24)
+Invalid hook call. Hooks can only be called inside of the body of a function component. This could happen for one of the following reasons:
+1. You might have mismatching versions of React and the renderer (such as React DOM)
+2. You might be breaking the Rules of Hooks
+3. You might have more than one copy of React in the same app
+See https://react.dev/link/invalid-hook-call for tips about how to debug and fix this problem.
+[2m14:40:10[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of null (reading 'useState')[39m
+      at exports.useState (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-DNKNjk6d.js?v=6484aa5f:760:30)
+      at Home (C:/Users/user/Documents/portifolio/app/page.tsx:154:34)
+      at Object.react_stack_bottom_frame (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-DnFjSFwK.js?v=92c82c0b:5310:11)
+      at renderWithHooks (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-DnFjSFwK.js?v=92c82c0b:2796:19)
+      at renderElement (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-DnFjSFwK.js?v=92c82c0b:2934:17)
+      at renderElement (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-DnFjSFwK.js?v=92c82c0b:3234:7)
+      at retryNode (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-DnFjSFwK.js?v=92c82c0b:3363:285)
+      at performWork (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-DnFjSFwK.js?v=92c82c0b:3855:9)
+      at null.<anonymous> (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-DnFjSFwK.js?v=92c82c0b:2472:12)
+[2m14:40:12[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to load url /app/globals.css (resolved id: C:/Users/user/Documents/portifolio/app/globals.css) in  virtual:vite-rsc/css. Does the file exist?[39m
+      at runInRunnerObject (workers/runner-worker/index.js:107:3)
+      at getWorkerEntryExport (workers/runner-worker/index.js:235:17)
+      at null.<anonymous> (workers/runner-worker/index.js:354:24)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m14:40:12[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to load url /app/globals.css (resolved id: C:/Users/user/Documents/portifolio/app/globals.css) in  virtual:vite-rsc/css. Does the file exist?[39m
+      at runInRunnerObject (workers/runner-worker/index.js:107:3)
+      at getWorkerEntryExport (workers/runner-worker/index.js:235:17)
+      at null.<anonymous> (workers/runner-worker/index.js:354:24)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m14:40:12[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to load url /app/globals.css (resolved id: C:/Users/user/Documents/portifolio/app/globals.css) in  virtual:vite-rsc/css. Does the file exist?[39m
+      at runInRunnerObject (workers/runner-worker/index.js:107:3)
+      at getWorkerEntryExport (workers/runner-worker/index.js:235:17)
+      at null.<anonymous> (workers/runner-worker/index.js:354:24)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m14:40:12[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vinext] RSC HMR error: Error: Connection closed.
+    at close (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=1092d971:2364:36)
+    at progress (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=1092d971:2437:28)
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+[2m14:40:15[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mSyntaxError: The requested module '/node_modules/.vite/deps/lucide-react.js?v=6f7ca008' does not provide an export named 'Github'
+[2m14:40:15[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mThe above error occurred in a React component:
+
+    at Lazy (<anonymous>)
+    at AwaitAppRenderDependencies [Server] (<anonymous>)
+    at Slot (http://localhost:3001/node_modules/vinext/dist/shims/slot.js?v=1092d971:42:17)
+    at LayoutSegmentProvider (http://localhost:3001/node_modules/vinext/dist/shims/layout-segment-context.js?v=1092d971:32:34)
+    at RedirectErrorBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:56:3)
+    at RedirectBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:86:29)
+    at Children (http://localhost:3001/node_modules/vinext/dist/shims/slot.js?v=1092d971:64:17)
+    at body (<anonymous>)
+    at html (<anonymous>)
+    at RootLayout [Server] (<anonymous>)
+    at default (about://React/Server/C:/Users/user/Documents/portifolio/app/layout.tsx?10:104:26)
+    at default (about://React/Server/C:/Users/user/Documents/portifolio/app/layout.tsx?10:104:26)
+    at Slot (http://localhost:3001/node_modules/vinext/dist/shims/slot.js?v=1092d971:42:17)
+    at LayoutSegmentProvider (http://localhost:3001/node_modules/vinext/dist/shims/layout-segment-context.js?v=1092d971:32:34)
+    at Slot (http://localhost:3001/node_modules/vinext/dist/shims/slot.js?v=1092d971:42:17)
+    at NavigationCommitSignal (http://localhost:3001/node_modules/vinext/dist/server/app-browser-navigation-controller.js?v=1092d971:184:36)
+    at RedirectErrorBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:56:3)
+    at RedirectBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:86:29)
+    at DevRecoveryBoundary (http://localhost:3001/node_modules/vinext/dist/shims/error-boundary.js?v=1092d971:268:3)
+    at BrowserRoot (http://localhost:3001/node_modules/vinext/dist/server/app-browser-entry.js?v=1092d971:209:24)
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+[2m14:40:16[22m [31m[1m[vite][22m[39m [31mInternal server error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: undefined. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.[39m
+      at renderElement (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3235:11)
+      at retryNode (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3359:285)
+      at renderNodeDestructive (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3340:265)
+      at renderNode (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3592:13)
+      at renderElement (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:2971:13)
+      at retryNode (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3359:285)
+      at renderNodeDestructive (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3340:265)
+      at finishFunctionComponent (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:2808:233)
+      at renderElement (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:2946:5)
+      at retryNode (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3359:285)
+[2m14:40:20[22m [31m[1m[vite][22m[39m [31mInternal server error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: undefined. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.[39m
+      at renderElement (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3235:11)
+      at retryNode (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3359:285)
+      at renderNodeDestructive (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3340:265)
+      at renderNode (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3592:13)
+      at renderElement (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:2971:13)
+      at retryNode (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3359:285)
+      at renderNodeDestructive (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3340:265)
+      at finishFunctionComponent (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:2808:233)
+      at renderElement (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:2946:5)
+      at retryNode (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3359:285)
+[2m14:40:23[22m [31m[1m[vite][22m[39m [31mInternal server error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: undefined. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.[39m
+      at renderElement (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3235:11)
+      at retryNode (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3359:285)
+      at renderNodeDestructive (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3340:265)
+      at renderNode (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3592:13)
+      at renderElement (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:2971:13)
+      at retryNode (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3359:285)
+      at renderNodeDestructive (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3340:265)
+      at finishFunctionComponent (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:2808:233)
+      at renderElement (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:2946:5)
+      at retryNode (C:/Users/user/Documents/portifolio/node_modules/.vite/deps_ssr/react-dom-server.edge.development-wNJXJ_aV.js?v=6484aa5f:3359:285)
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
