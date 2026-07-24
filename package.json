@@ -10,7 +10,7 @@
     "build": "cross-env NITRO_PRESET=vercel vite build",
     "start": "node .output/server/index.mjs",
     "test": "npm run build && node --test tests/rendered-html.test.mjs",
-    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
+   "lint": "eslint .",
     "db:generate": "drizzle-kit generate"
   },
   "dependencies": {
